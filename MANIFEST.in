@@ -1,0 +1,8 @@
+include README.md CONTRIBUTING.md mkdocs.yml .gitignore .gitattributes
+recursive-include configs *.yaml
+recursive-include docs *.md
+recursive-include notebooks *.py
+recursive-include tests *.py
+recursive-include .github *.yml
+include data/README.md
+global-exclude *.py[cod]

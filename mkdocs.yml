@@ -1,0 +1,29 @@
+site_name: DR Grading
+site_description: Retinal image classification and feature-based machine learning
+theme:
+  name: material
+  palette:
+    primary: teal
+    accent: cyan
+  features:
+    - navigation.sections
+    - content.code.copy
+nav:
+  - Overview: index.md
+  - Getting started: getting-started.md
+  - Dataset layout: data.md
+  - Experiment protocol: experiments.md
+  - Results explorer: results.md
+  - Python API: api.md
+  - Migration notes: migration.md
+  - Publishing: publishing.md
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences

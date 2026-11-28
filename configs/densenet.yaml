@@ -1,0 +1,13 @@
+data_dir: data/aptos
+output_dir: outputs/image
+model: densenet161
+num_classes: 5
+image_size: 224
+batch_size: 16
+num_workers: 0
+epochs: 30
+learning_rate: 0.001
+freeze_backbone: true
+balanced_sampling: true
+seed: 42
+accelerator: auto
